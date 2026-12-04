@@ -10,7 +10,7 @@ window.addEventListener("load", function() {
 	var muteBtn = document.querySelector("#mute");
 
 	function updateVolumeInfo() {
-		volumeSpan.textContent = Math.round(video.volume * 100) + "%";
+		volumeSpan.textContent = video.volume * 100 + "%";
 	}
 
 	
