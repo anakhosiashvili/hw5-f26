@@ -10,7 +10,7 @@ window.addEventListener("load", function() {
 	var muteBtn = document.querySelector("#mute");
 
 	function updateVolumeInfo() {
-		volumeSpan.textContent = Math.round(video.volume * 100) + "%";
+		volumeSpan.textContent = video.volume * 100 + "%";
 	}
 
 	
@@ -18,7 +18,6 @@ window.addEventListener("load", function() {
 	video.loop = false;
 	video.load();
 	slider.value = video.volume * 100;
-	updateVolumeInfo();
 
 	// play
 	document.querySelector("#play").addEventListener("click", function() {
